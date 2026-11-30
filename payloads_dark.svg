@@ -4,7 +4,7 @@
 <text x="28" y="30" font-size="15" font-weight="bold" fill="#ffa657">PAYLOAD MANIFEST</text>
 <text x="872" y="30" text-anchor="end" font-size="9.5" fill="#8b949e">13 REPOSITORIES &#183; ORDERED BY CREATION</text>
 <text x="28" y="44" font-size="8" fill="#8b949e">WHAT THE ROCKET CARRIES</text>
-<text x="872" y="44" text-anchor="end" font-size="7.5" fill="#8b949e">1 LIVE &#183; 8 WARM &#183; 4 COLD</text>
+<text x="872" y="44" text-anchor="end" font-size="7.5" fill="#8b949e">1 LIVE &#183; 7 WARM &#183; 5 COLD</text>
 <line x1="28" y1="52" x2="872" y2="52" stroke="#30363d"/>
 <rect x="28" y="214" width="844" height="3" fill="#8b949e" opacity="0.6"/>
 <line x1="28.0" y1="206" x2="28.0" y2="217" stroke="#ffa657"/><text x="31.0" y="212" font-size="6.5" fill="#ffa657">2025</text>
@@ -140,10 +140,10 @@
 <line x1="628.3" y1="186" x2="661.2" y2="186" stroke="#30363d"/>
 <line x1="628.3" y1="198" x2="661.2" y2="198" stroke="#30363d"/>
 <polygon points="629.3,90.1 660.2,90.1 654.2,83.1 635.3,83.1" fill="#0d1117" stroke="#8b949e"/>
-<rect x="641.8" y="76.1" width="6" height="5" fill="#ffa657" stroke="#ffa657"/>
+<rect x="641.8" y="76.1" width="6" height="5" fill="none" stroke="#8b949e"/>
 <text x="644.8" y="232" text-anchor="middle" font-size="8" fill="#f0f3f6">Portfolio</text>
 <text x="644.8" y="244" text-anchor="middle" font-size="6.5" fill="#8b949e">TypeScript &#183; 25.3 MB</text>
-<text x="644.8" y="255" text-anchor="middle" font-size="6.5" fill="#8b949e">WARM &#183; 10-01</text>
+<text x="644.8" y="255" text-anchor="middle" font-size="6.5" fill="#8b949e">COLD &#183; 10-01</text>
 <rect x="690.2" y="109.8" width="38.9" height="104.2" fill="#0d1117" stroke="#8b949e"/>
 <line x1="693.2" y1="121" x2="726.2" y2="121" stroke="#30363d"/>
 <line x1="693.2" y1="133" x2="726.2" y2="133" stroke="#30363d"/>
